@@ -1,0 +1,68 @@
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\resultSphere.docx
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\Fast GPU test.exe.config
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\Fast GPU test.exe
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\Fast GPU test.pdb
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.pdb
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.xml
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.SceneGraph.pdb
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.SceneGraph.xml
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.WinForms.pdb
+C:\Users\Max\Desktop\SphereBuilder\bin\Debug\SharpGL.WinForms.xml
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csprojAssemblyReference.cache
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.ResolveComReference.cache
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\Fast_GPU_test.Properties.Resources.resources
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.GenerateResource.cache
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.CoreCompileInputs.cache
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.CopyComplete
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\Fast GPU test.exe
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\Fast GPU test.pdb
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.Form1.resources
+C:\Users\Max\Desktop\SphereBuilder\obj\Debug\SphereBuilder.splashScreen.resources
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\resultSphere.docx
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\Fast GPU test.exe.config
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\Fast GPU test.pdb
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.pdb
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.xml
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.SceneGraph.pdb
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.SceneGraph.xml
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.WinForms.pdb
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\bin\Debug\SharpGL.WinForms.xml
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.csproj.AssemblyReference.cache
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.csproj.ResolveComReference.cache
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.Form1.resources
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\Fast_GPU_test.Properties.Resources.resources
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.splashScreen.resources
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.csproj.GenerateResource.cache
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBuilder.csproj.CoreCompileInputs.cache
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\SphereBu.78717165.Up2Date
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\№73    Тема «Разработка приложения формирования и отображения сфер  С ЗАПИСКОЙ\obj\Debug\Fast GPU test.pdb
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\bin\Debug\resultSphere.docx
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\bin\Debug\Fast GPU test.exe.config
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\bin\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\bin\Debug\Fast GPU test.pdb
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.AssemblyReference.cache
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.ResolveComReference.cache
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.Form1.resources
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\Fast_GPU_test.Properties.Resources.resources
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.splashScreen.resources
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.GenerateResource.cache
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBuilder.csproj.CoreCompileInputs.cache
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\SphereBu.78717165.Up2Date
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\SphereBuilder\obj\Debug\Fast GPU test.pdb
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\bin\Debug\resultSphere.docx
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\bin\Debug\Fast GPU test.exe.config
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\bin\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\bin\Debug\Fast GPU test.pdb
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.csproj.AssemblyReference.cache
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.csproj.ResolveComReference.cache
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.Form1.resources
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\Fast_GPU_test.Properties.Resources.resources
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.splashScreen.resources
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.csproj.GenerateResource.cache
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBuilder.csproj.CoreCompileInputs.cache
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\SphereBu.78717165.Up2Date
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\Fast GPU test.exe
+C:\Users\medve\OneDrive\Desktop\,\SphereBuilder\obj\Debug\Fast GPU test.pdb
